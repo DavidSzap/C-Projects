@@ -1,0 +1,48 @@
+POWERLIFTING TOTAL AND STRENGTH/MASS RATIO CALCULATOR
+
+How it works:
+- The program gives prompts for the weight done on 5 individual lifts in pounds, in which it will then calculate a total.
+- It then uses conditional logic to map an input bodyweight towards a competitive powerlifting weightclass.
+- It then calculates a ratio of the total to bodyweight using floating-point casting, to categorize strength levels from Beginner to Elite.
+- The program also uses while loops to reject certain inputs, such as negative numbers for weights and invalid character selections.
+
+This program runs on Windows only, and is compiled using GCC and the prompt:
+gcc powerliftrater.c -o powerliftrater
+./powerliftrater
+
+Overall, this project taught me variable types (int, double, char), the printf function, the scanf function, format specifiers, if and else logic, simple while loops, 
+while (1) and break; logic, floating-point casting, "whitespace" ( "%c") directive, extended libraries (<windows.h>) and the Sleep() function.
+
+This project also taught me the skill of debugging code and introduced me to basic coding logic that I will take with me throughout the rest of my career.
+
+This project does have limitations. For one, due to the extended library used, it can only run on Windows as of recent. In addition, when asked for an integer or a double and
+inputting a char value, the code completely breaks. My next steps to improve this project would use a different delay function to allow for all types of computer engines, using 
+reusable functions to repeat input validation for cleaner code, and implementing buffer clearing to get rid of the code's current bug.
+
+Sample Output:
+Enter Bench Press weight in lbs: 225
+
+Enter Squat weight in lbs: 315
+
+Enter Deadlift weight in lbs: 405
+
+Enter attached Dip weight in lbs: 45
+
+Enter attached Pullup weight in lbs: 25
+
+Your Total is 1015 lbs!
+
+Enter your Bodyweight in lbs: 185
+
+You compete in the 82kg+ weightclass!
+
+Are you a male or a female? (answer M/F): M
+
+Understood. Ready for me to rank your powerlifting strength? (answer Y/N): Y
+
+Calculating...
+Intermediate level lifter with a total of 1015 lbs at 185 lbs bodyweight. You are the top 40% of male powerlifters.
+
+=======================================================================
+Project was completed on Jan 2, 2027.
+
